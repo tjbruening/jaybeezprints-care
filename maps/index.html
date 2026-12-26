@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jay Bee Farms — Seed Starter Planting Maps</title>
+<style>
+  :root { --cream:#ffffff; --green:#18435D; --ink:#1a2b34; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink);
+         font-family: Georgia, 'Times New Roman', serif; line-height:1.55; }
+  .wrap { max-width:640px; margin:0 auto; padding:28px 20px 40px; }
+  header { text-align:center; margin-bottom:8px; }
+  header img { width:84px; height:auto; background:#18435D; border:1px solid #c9d6dd;
+               border-radius:14px; }
+  h1 { color:var(--green); font-size:2rem; margin:10px 0 2px; }
+  .tag { margin:0 0 8px; font-style:italic; }
+  .intro { text-align:center; margin:10px 0 4px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:22px; }
+  .card { border:1px solid #c9d6dd; border-radius:12px; padding:14px 12px 12px;
+          text-align:center; display:flex; flex-direction:column; }
+  .card .imgbox { flex:1; display:flex; align-items:center; justify-content:center; }
+  .card img { max-width:100%; max-height:150px; width:auto; height:auto; }
+  .card h2 { color:var(--green); font-size:1.12rem; margin:10px 0 0; }
+  .card p { margin:2px 0 10px; font-size:.92rem; }
+  .card a { display:block; background:var(--green); color:#fff; text-decoration:none;
+            padding:11px 10px; border-radius:10px;
+            font-family: Arial, Helvetica, sans-serif; font-weight:bold; font-size:.95rem; }
+  footer { text-align:center; font-size:.85rem; margin-top:28px; color:#55707e; }
+  footer .small { font-size:.75rem; margin-top:6px; }
+  @media (max-width:380px) { .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="bee-brand.png" alt="Jay Bee Farms bee logo">
+    <h1>Jay Bee Farms</h1>
+    <p class="tag">Seed Starter Planting Maps</p>
+  </header>
+
+  <p class="intro">Your free planting maps. Tap your tray to open its map, then print it and track what you sowed, when it sprouted, and when you transplanted.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="imgbox"><img src="harvest-card.png" alt="Harvest seed starter tray"></div>
+      <h2>Harvest</h2>
+      <p>23 pods</p>
+      <a href="harvest-planting-map.pdf">Open the Map</a>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="harvest-slim-card.png" alt="Harvest Slim seed starter tray"></div>
+      <h2>Harvest Slim</h2>
+      <p>23 pods</p>
+      <a href="harvest-slim-planting-map.pdf">Open the Map</a>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="sprout-card.png" alt="Sprout seed starter tray"></div>
+      <h2>Sprout</h2>
+      <p>15 pods</p>
+      <a href="sprout-planting-map.pdf">Open the Map</a>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="harvest-360-card.png" alt="Harvest 360 seed starter tray"></div>
+      <h2>Harvest 360</h2>
+      <p>23 pods</p>
+      <a href="harvest-360-planting-map.pdf">Open the Map</a>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="bounty-card.png" alt="Bounty seed starter tray"></div>
+      <h2>Bounty</h2>
+      <p>50 pods</p>
+      <a href="bounty-planting-map.pdf">Open the Map</a>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="farm-card.png" alt="Farm seed starter tray"></div>
+      <h2>Farm</h2>
+      <p>85 pods</p>
+      <a href="farm-planting-map.pdf">Open the Map</a>
+    </div>
+  </div>
+
+  <footer>
+    Jay Bee Farms · Printed to order in Florida
+    <div class="small">Not affiliated with AeroGarden.</div>
+  </footer>
+</div>
+</body>
+</html>
