@@ -85,5 +85,20 @@
     <div class="small">Not affiliated with AeroGarden.</div>
   </footer>
 </div>
+<script>
+// Counts map opens per tray: no cookies, no visitor ID. The links work the same without it.
+(function () {
+  var last = '', at = 0;
+  function count(e) {
+    var a = e.target.closest && e.target.closest('.card a'), m = a && /([a-z0-9-]+)-planting-map\.pdf$/.exec(a.getAttribute('href'));
+    if (!m || (e.type === 'auxclick' && e.button !== 1)) return;
+    if (m[1] === last && Date.now() - at < 2000) return; // a double tap is one open
+    last = m[1]; at = Date.now();
+    try { navigator.sendBeacon('https://garden-defense-board.garden-defense-board.workers.dev/map', JSON.stringify({ m: m[1] })); } catch (x) {}
+  }
+  document.addEventListener('click', count);
+  document.addEventListener('auxclick', count); // middle click opens a new tab
+})();
+</script>
 </body>
 </html>
